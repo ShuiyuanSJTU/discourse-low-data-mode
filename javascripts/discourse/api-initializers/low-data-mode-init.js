@@ -19,7 +19,7 @@ export default apiInitializer((api) => {
       }
   );
   api.modifyClass(
-    "route:preferences-interface",
+    "route:preferences.interface",
     (Superclass) =>
       class extends Superclass {
         init() {
