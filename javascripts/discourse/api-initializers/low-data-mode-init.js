@@ -52,6 +52,7 @@ export default apiInitializer((api) => {
             "text/html"
           ).body.firstChild;
           targetPlaceholder.replaceWith(previous);
+          event.stopPropagation();
         });
         elem.replaceWith(placeholder);
       }
